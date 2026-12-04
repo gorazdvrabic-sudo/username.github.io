@@ -35,7 +35,7 @@
 :root{--navy:#102a38;--navy2:#173a4d;--gold:#c9a970;--ink:#1d2a32;--muted:#536d78;--line:rgba(16,42,56,.14);--shadow:0 24px 60px rgba(8,18,25,.12);--c:1180px;--h:Georgia,"Times New Roman",serif;--b:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:linear-gradient(180deg,#f5f1ea,#f0ece6);color:var(--ink);font:400 1rem/1.6 var(--b)}
+body{margin:0;background:linear-gradient(180deg,#f5f1ea,#f0ece6);color:var(--ink);font:400 .94rem/1.6 var(--b)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
@@ -56,7 +56,7 @@ button{font:inherit}
 .hero-inner{position:relative;display:grid;width:min(var(--c),calc(100% - 32px));grid-template-columns:1.5fr .7fr;align-items:center;gap:38px;padding:100px 0 72px}
 .eyebrow{display:inline-block;margin:0 0 18px;padding:7px 12px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.08);color:#edf5fb;font-size:.8rem;font-weight:600}
 h1,h2,h3{margin:0 0 12px;color:var(--navy);font-family:var(--h);font-weight:500;line-height:1.1;letter-spacing:-.01em}
-.hero h1{max-width:660px;color:#fff;font-size:clamp(2.4rem,4vw,4.2rem);text-shadow:0 14px 30px rgba(0,0,0,.18)}
+.hero h1{max-width:660px;color:#fff;font-size:clamp(2rem,3.4vw,3.1rem);text-shadow:0 14px 30px rgba(0,0,0,.18)}
 .hero p{max-width:680px;margin:0;color:rgba(255,255,255,.9)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:12px;font-weight:700;transition:transform .2s}
@@ -65,56 +65,58 @@ h1,h2,h3{margin:0 0 12px;color:var(--navy);font-family:var(--h);font-weight:500;
 .btn-secondary{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff}
 .hero-card{justify-self:end;width:min(100%,340px);padding:22px 20px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.1);backdrop-filter:blur(10px)}
 .hero-card .label{margin:0 0 10px;color:rgba(255,255,255,.8);font-size:.85rem;font-weight:600}
-.hero-card h2{margin-bottom:14px;color:#fff;font-size:clamp(1.6rem,2vw,2.1rem)}
+.hero-card h2{margin-bottom:14px;color:#fff;font-size:clamp(1.3rem,1.8vw,1.6rem)}
 .hero-card ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-.hero-card li{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.92);font-size:.95rem}
+.hero-card li{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.92);font-size:.9rem}
 .dot{flex:0 0 9px;width:9px;height:9px;border-radius:50%;background:#e2c283;box-shadow:0 0 0 6px rgba(199,166,106,.1)}
 .stats{position:relative;z-index:2;display:grid;width:min(var(--c),calc(100% - 32px));grid-template-columns:repeat(4,1fr);gap:16px;margin:-34px auto 0}
 .stat{padding:18px 14px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.94);box-shadow:var(--shadow);text-align:center}
-.stat strong{display:block;margin-bottom:6px;color:var(--navy);font:500 clamp(1.8rem,2.5vw,2.6rem)/1 var(--h)}
-.stat span{color:var(--muted);font-size:.85rem;font-weight:600}
+.stat strong{display:block;margin-bottom:6px;color:var(--navy);font:500 clamp(1.5rem,2vw,2rem)/1 var(--h)}
+.stat span{color:var(--muted);font-size:.78rem;font-weight:600}
 main{padding:62px 0 80px}
 section{margin-top:56px;scroll-margin-top:90px}
 .intro{max-width:780px;margin:0 auto 20px;text-align:center}
-.intro h2{margin-bottom:8px;font-size:clamp(2rem,3vw,3rem)}
+.intro h2{margin-bottom:8px;font-size:clamp(1.55rem,2.4vw,2.1rem)}
 .intro p{margin:0;color:var(--muted)}
 .panel{padding:22px;border:1px solid var(--line);border-radius:28px;background:rgba(255,255,255,.76)}
 .highlight{margin:0 0 18px;padding:16px 18px;border:1px solid rgba(199,166,106,.18);border-radius:14px;background:rgba(199,166,106,.08);color:var(--navy);font-weight:700;text-align:center}
 .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .card{min-width:0;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
-.card h3{font-size:clamp(1.5rem,2vw,2rem)}
+.card h3{font-size:clamp(1.2rem,1.6vw,1.4rem)}
 .card p,.card li,.faq-item p,.contact-box p{margin:0;color:var(--muted)}
 .card ul{display:grid;gap:8px;margin:14px 0 0;padding-left:18px}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
-.badge{padding:6px 10px;border:1px solid rgba(23,58,77,.1);border-radius:999px;background:rgba(23,58,77,.03);color:var(--navy);font-size:.8rem;font-weight:600}
+.badge{padding:6px 10px;border:1px solid rgba(23,58,77,.1);border-radius:999px;background:rgba(23,58,77,.03);color:var(--navy);font-size:.74rem;font-weight:600}
 .gallery-card{position:relative;display:block;width:100%;margin-top:18px;padding:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;cursor:pointer;transition:transform .2s}
 .gallery-card:hover,.gallery-card:focus-visible{transform:translateY(-2px)}
 .gallery-card img{width:100%;height:280px;object-fit:cover}
 .gallery-card__overlay{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;background:linear-gradient(180deg,transparent,rgba(10,20,24,.78));color:#fff}
-.gallery-card__overlay strong{font:500 1.6rem/1 var(--h)}
-.gallery-card__overlay span{font-size:.85rem}
+.gallery-card__overlay strong{font:500 1.35rem/1 var(--h)}
+.gallery-card__overlay span{font-size:.75rem}
 .tablewrap{max-width:560px;margin:0 auto;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff}
 .prices{width:100%;border-collapse:collapse}
 .prices th,.prices td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left}
 .prices thead th{background:var(--navy);color:#fff;font-size:.9rem}
 .prices tbody th{font-weight:500}
 .prices td,.prices thead th:not(:first-child){text-align:right}
-.notes{display:grid;gap:6px;max-width:560px;margin:18px auto 0;padding-left:20px;color:var(--muted)}
+.notes{display:grid;gap:6px;max-width:560px;margin:18px auto 0;padding-left:20px;color:var(--muted);font-size:.85rem}
 .notes a{color:var(--navy2);font-weight:600;text-decoration:underline}
 .prices td{color:var(--navy);font-weight:700}
 .prices tr:last-child th,.prices tr:last-child td{border-bottom:0}
 .note{max-width:560px;margin:14px auto 0;color:var(--muted);text-align:center}
 .times{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:6px}
-.times span{display:block;color:var(--muted);font-size:.9rem}
-.times strong{font:500 1.8rem/1.2 var(--h);color:var(--navy)}
+.times span{display:block;color:var(--muted);font-size:.8rem}
+.times strong{font:500 1.5rem/1.2 var(--h);color:var(--navy)}
 .card .dist{display:block;columns:2;column-gap:32px;padding:0;list-style:none}
 .dist li{break-inside:avoid;margin-bottom:6px}
+.card li,.faq-item p{font-size:.9rem}
+.map small,.lightbox-caption{font-size:.85rem}
 .faq{display:grid;gap:16px}
 .faq-item{padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.9)}
-.faq-item h3{margin-bottom:7px;font-size:clamp(1.3rem,2vw,1.7rem)}
+.faq-item h3{margin-bottom:7px;font-size:clamp(1.05rem,1.5vw,1.2rem)}
 .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
 .contact-box{padding:22px;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
-.contact-box h3{font-size:clamp(1.8rem,2.8vw,2.4rem)}
+.contact-box h3{font-size:clamp(1.4rem,2vw,1.7rem)}
 .contact-list{display:grid;gap:12px;margin-top:18px}
 .contact-item{display:flex;align-items:flex-start;gap:12px}
 .icon{display:grid;flex:0 0 40px;width:40px;height:40px;place-items:center;border:1px solid rgba(199,166,106,.18);border-radius:12px;background:rgba(199,166,106,.1)}
@@ -128,7 +130,7 @@ section{margin-top:56px;scroll-margin-top:90px}
 .lightbox.open{visibility:visible;opacity:1;pointer-events:auto}
 .lightbox-backdrop{position:absolute;inset:0;background:rgba(12,18,22,.76)}
 .lightbox-dialog{position:relative;z-index:1;width:min(920px,100%);overflow:hidden;border-radius:22px;background:#fff;outline:none}
-.lightbox-title{margin:0;padding:18px 64px 8px 22px;font-size:clamp(1.6rem,3vw,2.2rem)}
+.lightbox-title{margin:0;padding:18px 64px 8px 22px;font-size:clamp(1.3rem,2.2vw,1.7rem)}
 .lightbox-close,.lightbox-nav{position:absolute;z-index:3;display:grid;place-items:center;border:0;cursor:pointer;width:42px;height:42px;border-radius:50%;font-size:1.8rem;line-height:1}
 .lightbox-close{top:12px;right:12px;background:rgba(21,44,57,.09);color:var(--navy)}
 .lightbox-stage{display:grid;min-height:220px;place-items:center;padding:12px 58px 20px;background:linear-gradient(180deg,#f7f5f1,#fff)}
@@ -138,7 +140,7 @@ section{margin-top:56px;scroll-margin-top:90px}
 .lightbox-nav[data-d="1"]{right:10px}
 .lightbox-caption{margin:0;padding-top:8px;color:var(--muted);font-weight:600;text-align:center}
 footer{margin-top:58px;padding:26px 0 32px;background:linear-gradient(135deg,#152c39,#0f212d);color:rgba(255,255,255,.9)}
-.footer-inner{display:flex;width:min(var(--c),calc(100% - 32px));flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 auto;font-size:.92rem}
+.footer-inner{display:flex;width:min(var(--c),calc(100% - 32px));flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 auto;font-size:.82rem}
 .footer-inner a{color:#e5f0f8;font-weight:600}
 @media(max-width:980px){
 .lang{position:relative;top:auto;left:auto;width:max-content;margin:10px auto;padding:5px}
@@ -263,7 +265,9 @@ footer{margin-top:58px;padding:26px 0 32px;background:linear-gradient(135deg,#15
 <ul>
 <li>Večja spalnica z zakonsko posteljo</li>
 <li>Manjša spalnica z dvema enojnima posteljama</li>
-<li>Dnevni prostor s kuhinjo</li>
+<li>Dnevni prostor</li>
+<li>Opremljena kuhinja in kopalnica</li>
+<li>Pokrito parkirišče</li>
 <li>Dostop do vrta, kjer se lahko sončite ali posedite v senci</li>
 </ul>
 <p style="margin-top:18px"><a class="btn btn-primary" href="mailto:villamare.olive.lavender@gmail.com?subject=Povpraševanje%20za%20apartma%20Lavender">Pošljite povpraševanje</a></p>
